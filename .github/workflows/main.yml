@@ -1,4 +1,4 @@
-na me: Main Taski workflow
+name: Main Taski workflow
 
 on:
   push:
